@@ -1222,7 +1222,7 @@ function fishResolve(g){
   fishMessage(g,'成功釣魚！ '+fishFormula(cards)+'　獲得 1 分。');
   fishLater(g,()=>fishCollect(g,cards),650);
  }else{
-  fishMessage(g,'未配對：'+fishFormula(cards)+'。兩秒後蓋牌，交換回合。');
+  fishMessage(g,'未配對：'+fishFormula(cards));
   fishLater(g,()=>{for(const c of cards){c.flipped=false;g.els[c.id].classList.remove('miss')}fishRefresh(g);fishLater(g,()=>fishEndTurn(g),400)},2000);
  }
 }
