@@ -1516,7 +1516,7 @@ main{padding-top:30px}
     ]});
   }
 
-  function openLesson(index){document.body.classList.remove('home-active');document.getElementById('homeScreen').classList.remove('active');document.getElementById('lessonScreen').classList.add('active');renderLesson(index);window.scrollTo({top:0,behavior:'smooth'})}
+  function openLesson(index){fishShowScreen('lessonScreen');renderLesson(index);window.scrollTo({top:0,behavior:'instant'})}
   function goHome(){clearTeachingAnimation();document.getElementById('lessonScreen').classList.remove('active');document.getElementById('homeScreen').classList.add('active');document.body.classList.add('home-active');window.scrollTo({top:0,behavior:'smooth'})}
   function showComingSoon(name){appNotice('敬請期待',name+'目前尚在規劃中。')}
   function changeSection(delta){if(current+delta>=lessons.length){goHome();return}renderLesson(current+delta);window.scrollTo({top:0,behavior:'smooth'})}
